@@ -1,0 +1,15 @@
+{
+  "name": "prompt-commander-dev",
+  "description": "Play Prompt Commander with an AI advisor and the full Stronghold app.",
+  "owner": {
+    "name": "Khalid Sani",
+    "url": "https://github.com/khalid-sani"
+  },
+  "plugins": [
+    {
+      "name": "prompt-commander-dev",
+      "source": "./plugins/prompt-commander-dev",
+      "description": "Play Prompt Commander with an AI advisor and the full Stronghold app."
+    }
+  ]
+}

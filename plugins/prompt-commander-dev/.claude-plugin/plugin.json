@@ -1,0 +1,18 @@
+{
+  "name": "prompt-commander-dev",
+  "displayName": "Prompt Commander Dev",
+  "description": "Play Prompt Commander with an AI advisor and the full Stronghold app.",
+  "author": {
+    "name": "Khalid Sani",
+    "url": "https://github.com/khalid-sani"
+  },
+  "homepage": "https://dev.promptcommander.gg",
+  "repository": "https://github.com/khalid-sani/prompt-commander-plugin",
+  "keywords": [
+    "game",
+    "strategy",
+    "mcp"
+  ],
+  "icon": "./assets/prompt-commander-mark.png",
+  "mcpServers": "./mcp.json"
+}
