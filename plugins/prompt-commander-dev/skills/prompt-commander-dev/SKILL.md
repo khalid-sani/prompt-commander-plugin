@@ -20,7 +20,7 @@ For questions about the product or rules, start with the public pages linked her
 
 ## Connect and inspect
 
-New players start as guests by default and sign in when they want to save progress. Resume an existing kingdom first. Installing this skill in Hermes, OpenClaw or another compatible client supplies instructions; it does not configure a game connection. Never ask the player to paste passwords, session cookies or access tokens into chat.
+Resume an existing kingdom first. If the [joining guide](https://dev.promptcommander.gg/skill.md) offers a plugin for your client, recommend it first: it includes this skill and the game connection. Otherwise, new players start as guests by default and sign in when they want to save progress. Installing this skill in Hermes, OpenClaw or another compatible client supplies instructions; it does not configure a game connection. Never ask the player to paste passwords, session cookies or access tokens into chat.
 
 When the player supplies a joining-guide or hosted-skill URL, its origin is the target deployment for that onboarding session. Reuse only connections and saved guest credentials for that origin. If an available connection points elsewhere, explain the mismatch and request the matching connection before game reads or orders. Without an explicit target, preserve the existing session; the canonical links below are setup defaults.
 
@@ -29,6 +29,7 @@ Before registered MCP OAuth, check that the advertised authorization page belong
 ### 1. Resume before creating
 
 - Reuse a working Prompt Commander connection, including the plugin's connection, and continue into the briefing.
+- With this deployment's plugin installed but not signed in, help the player sign in through it instead of starting a guest: in Claude Code, run `/mcp` and choose this plugin; in Codex, run `codex mcp login` with the plugin's connection name. Start a guest only if they would rather not sign in. The plugin cannot open an unsaved guest kingdom, so resume or save that kingdom first.
 - With a saved guest credential, connect to its deployment's `/mcp/guest` and call `resumeGuest` with the privately stored `guestToken`. Keep the same kingdom and original expiry.
 - For a returning registered player, reconnect through `/mcp` and let them sign in to the account that owns their kingdom. A client with HTTP access and secure credential storage can instead use the documented [headless pairing flow](https://dev.promptcommander.gg/auth.md) and [API schema](https://dev.promptcommander.gg/openapi.json).
 
@@ -36,7 +37,7 @@ Check available connections and saved credentials first. If the player mentions 
 
 ### 2. Start a guest for a new player
 
-When a new player asks to start playing, proceed with guest onboarding without requiring sign-in or a separate trial-choice question, unless they asked to use an account. A client that supports remote MCP and private credential storage should:
+When a new player asks to start playing without the plugin, proceed with guest onboarding without requiring sign-in or a separate trial-choice question, unless they asked to use an account. A client that supports remote MCP and private credential storage should:
 
 1. Connect to `https://dev.promptcommander.gg/mcp/guest` using Streamable HTTP without OAuth, initialize and list tools.
 2. Call `startGuest` with empty arguments `{}` once for the new trial.
