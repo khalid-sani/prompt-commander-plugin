@@ -1,6 +1,6 @@
 {
   "version": "0.3.0",
-  "sourceCommit": "762a9b1296ff73428f68d654d12afddd4db7a867",
+  "sourceCommit": "b7b919820dbfd1545ef9dda609f0d325208587e0",
   "files": {
     ".agents/plugins/marketplace.json": "sha256:9b3f30f9d457503d1b823d164bb6700befb7dc11ac62ed70bcf95dfd5961ecb6",
     ".claude-plugin/marketplace.json": "sha256:59c05ff288d82dfa075c6c1d0c4000a45e8774f05944ea19fcc74e7cf6c577c8",
@@ -9,7 +9,7 @@
     "plugins/prompt-commander-dev/assets/prompt-commander-mark.png": "sha256:ce165924e8d3ca97bb6928ec2c69e5088d449e73c7c22acda2ba411fb265856d",
     "plugins/prompt-commander-dev/mcp.json": "sha256:18e427cecef4b219cae0584e96b3b4635560da25e99e928b3958c8369e3fa1a3",
     "plugins/prompt-commander-dev/plugin.json": "sha256:abeaf1843eb87824534fcb2bd091159ecb7034df64f5e074caac9c93e5c9ce1b",
-    "plugins/prompt-commander-dev/skills/prompt-commander-dev/SKILL.md": "sha256:f6a7e979273754b01b6ef0593110f5e7dbe5d98f0622a32ab198c75801435f48",
+    "plugins/prompt-commander-dev/skills/prompt-commander-dev/SKILL.md": "sha256:ae3745cfe60563d846ff5a88e548998201855f63ec9726b0984e41b334ecde36",
     "README.md": "sha256:460c4ce92396d0285cf934cdb16991ef1d836595b2f9828eafc0145c5f9e9960"
   }
 }
